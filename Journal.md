@@ -9,6 +9,10 @@ In my original plans for the website, I was thinking I would use a CSS framework
 #### Landing page
 I want the website to have a PC game like feel to it so the landing page will need to be splashy with large navigation items.
 
+#### Promises vs Observables
+I like the idea of using Observables in my code. I understand the added cost in file size and dependency, but am attracted to the streaming nature of Observables. I want to leave the door open to experimenting with web sockets or some other streaming resource, and I think it would be a good idea to have Observables in my toolbelt.
+* [Observables vs. Promises — Which One Should You Use?](https://betterprogramming.pub/observables-vs-promises-which-one-should-you-use-c19aef53c680) - Jose Granja
+
 
 
 
