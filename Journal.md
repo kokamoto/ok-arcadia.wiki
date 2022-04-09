@@ -13,6 +13,13 @@ I want the website to have a PC game like feel to it so the landing page will ne
 I like the idea of using Observables in my code. I understand the added cost in file size and dependency, but am attracted to the streaming nature of Observables. I want to leave the door open to experimenting with web sockets or some other streaming resource, and I think it would be a good idea to have Observables in my toolbelt.
 * [Observables vs. Promises — Which One Should You Use?](https://betterprogramming.pub/observables-vs-promises-which-one-should-you-use-c19aef53c680) - Jose Granja
 
+#### DataSource and DataSourceManager
+I need to document the architecture for DataSource and DataSourceManager. Perhaps add it as a "Lab" page? For now I'll just jot down my current thoughts without context, and hopefully I'll compile it into one document in the near future.
+
+* DataSourceManager should maintain a Query state/store, so that it can be initialized with a DataSource and default Query.
+* When the `fetch` method is called with a Query on a DataSourceManager, the "new" Query should replace the old one in the store.
+* Should I add `page` method to DataSourceManager which updates the paging attributes (`top` and `skip`) of the Query in store and executes a new fetch?
+
 
 
 
